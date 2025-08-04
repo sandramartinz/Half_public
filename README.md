@@ -7,10 +7,17 @@ This is a request page for access to the private project: https://github.com/san
 
 ## How to Request Access
 
-Please Send an email to sandra.martin.1@etu.univ-amu.fr with order of email being 'Acess to Half repository in github'. 
-- Your GitHub/GitLab username
-- Your Institution
-- Why you’d like access 
+To request access to the **Half** repository, please send an email with the following details:
+
+### 📧 Email Instructions
+
+- **To:** sandra.martin.1@etu.univ-amu.fr 
+- **Subject line:** `Access to Half repository on GitHub`
+
+### Please include in your message:
+- Your **GitHub username**
+- Your **institution or affiliation**
+- A brief explanation of **why you’d like access**
 
 Once your request is reviewed, you will be added as a collaborator and receive an invite to access the private repository.
 
